@@ -7,7 +7,7 @@ import Testimonials from './components/Testimonials/Testimonials';
 import TextLoopSection from './components/TextLoopSection/TextLoopSection';
 import Process from './components/Process/Process';
 import Footer from './components/Footer/Footer';
-import CTA from './components/CTA/Cta';
+import CTA from './components/CTA/CTA';
 
 function App() {
   return (

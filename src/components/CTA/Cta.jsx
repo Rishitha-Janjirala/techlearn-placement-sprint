@@ -1,4 +1,4 @@
-import "./CTA.css";
+import "./Cta.css";
 import { FaArrowRight, FaRocket } from "react-icons/fa";
 
 function CTA() {

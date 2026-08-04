@@ -2,8 +2,7 @@
 
 A modern, responsive React + Vite landing page for **TechLearn's Placement Sprint** — a program designed to help students crack software engineering interviews and land jobs. This project was built as a Round 1 frontend submission for the TechLearn Internship Program, showcasing UI/UX thinking, component architecture, responsiveness, and a conversion-focused marketing site.
 
-**Live Demo:** [Add your deployed URL here]
-**Repository:** [Add your GitHub repo link here]
+**Live Demo:** https://techlearn-placement-sprint-pi.vercel.app/
 
 ---
 

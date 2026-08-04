@@ -1,0 +1,82 @@
+/* Google Font */
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+
+*{
+    font-family: "Poppins", sans-serif;
+}
+
+.custom-navbar{
+    background:#ffffff;
+    padding:14px 0;
+    box-shadow:0 4px 20px rgba(0,0,0,0.06);
+}
+
+.logo-icon{
+    font-size:30px;
+    color:#2563EB;
+}
+
+.logo-text{
+    margin-left:10px;
+    font-size:1.4rem;
+    font-weight:700;
+    color:#0F172A;
+}
+
+.navbar-nav .nav-link{
+    margin:0 12px;
+    color:#475569;
+    font-weight:500;
+    transition:.3s;
+}
+
+.navbar-nav .nav-link:hover{
+    color:#2563EB;
+}
+
+.navbar-nav .nav-link.active{
+    color:#2563EB;
+}
+
+.custom-btn{
+    background:#2563EB;
+    color:#fff;
+    padding:10px 24px;
+    border-radius:50px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.custom-btn:hover{
+    background:#1d4ed8;
+    color:#fff;
+    transform:translateY(-2px);
+}
+
+.navbar-toggler{
+    border:none;
+}
+
+.navbar-toggler:focus{
+    box-shadow:none;
+}
+
+/* Mobile */
+
+@media(max-width:991px){
+
+    .navbar-collapse{
+        margin-top:20px;
+        text-align:center;
+    }
+
+    .navbar-nav{
+        gap:12px;
+    }
+
+    .custom-btn{
+        width:100%;
+        margin-top:18px;
+    }
+
+}

@@ -1,0 +1,253 @@
+.hero-section{
+
+    padding:40px 0;
+    background:#f8fbff;
+    overflow:hidden;
+
+}
+
+.hero-badge{
+
+    display:inline-block;
+    background:#eaf2ff;
+    color:#2563eb;
+    padding:8px 18px;
+    border-radius:30px;
+    font-weight:600;
+    margin-bottom:25px;
+
+}
+
+.hero-title{
+
+    font-size:3.5rem;
+    font-weight:700;
+    color:#0f172a;
+    line-height:1.2;
+
+}
+
+.hero-title span{
+
+    color:#2563eb;
+
+}
+
+.hero-description{
+
+    margin-top:25px;
+    color:#64748b;
+    font-size:1.1rem;
+    line-height:1.8;
+
+}
+
+.hero-buttons{
+
+    margin-top:35px;
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+
+}
+
+.hero-btn{
+
+    border-radius:40px;
+    padding:14px 28px;
+    font-weight:600;
+
+}
+
+.hero-btn-outline{
+
+    border-radius:40px;
+    padding:14px 28px;
+    font-weight:600;
+
+}
+
+.hero-students{
+
+    display:flex;
+    align-items:center;
+    gap:15px;
+    margin-top:35px;
+
+}
+
+.avatars img{
+
+    width:42px;
+    height:42px;
+    border-radius:50%;
+    margin-left:-10px;
+    border:3px solid white;
+
+}
+
+.hero-image{
+
+    position:relative;
+    text-align:center;
+
+}
+
+.hero-image img{
+
+    width:100%;
+    max-width:540px;
+
+}
+
+.floating-card{
+
+    position:absolute;
+    display:flex;
+    align-items:center;
+    gap:15px;
+
+    background:white;
+    padding:15px 20px;
+    border-radius:16px;
+    box-shadow:0 15px 35px rgba(0,0,0,.08);
+
+}
+
+.floating-card svg{
+
+    color:#2563eb;
+    font-size:24px;
+
+}
+
+.floating-card h5{
+
+    margin:0;
+    font-weight:700;
+
+}
+
+.floating-card span{
+
+    font-size:14px;
+    color:#64748b;
+
+}
+
+.card1{
+
+    top:10%;
+    right:0;
+
+}
+
+.card2{
+
+    bottom:25%;
+    left:0;
+
+}
+
+.card3{
+
+    bottom:5%;
+    right:10%;
+
+}
+
+/* Responsive */
+
+@media(max-width:991px){
+
+.hero-section{
+
+padding:80px 0;
+
+}
+
+.hero-content{
+
+text-align:center;
+
+}
+
+.hero-buttons{
+
+justify-content:center;
+
+}
+
+.hero-students{
+
+justify-content:center;
+
+}
+
+.hero-title{
+
+font-size:2.7rem;
+
+}
+
+.hero-image{
+
+margin-top:60px;
+
+}
+
+.card1{
+
+top:0;
+right:5%;
+
+}
+
+.card2{
+
+left:5%;
+
+}
+
+.card3{
+
+right:5%;
+
+}
+
+}
+
+@media(max-width:576px){
+
+.hero-title{
+
+font-size:2.1rem;
+
+}
+
+.hero-description{
+
+font-size:1rem;
+
+}
+
+.hero-buttons{
+
+flex-direction:column;
+
+}
+
+.hero-btn,
+.hero-btn-outline{
+
+width:100%;
+
+}
+
+.floating-card{
+
+transform:scale(.8);
+
+}
+
+}

@@ -1,0 +1,140 @@
+.about-section {
+  padding: 100px 0;
+  background: linear-gradient(135deg, #ffffff 0%, #f8fbff 100%);
+}
+
+.about-header {
+  margin-bottom: 60px;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.about-tag {
+  display: inline-block;
+  padding: 8px 18px;
+  background: #eaf2ff;
+  color: #2563eb;
+  border-radius: 30px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  font-size: 0.85rem;
+  letter-spacing: 0.5px;
+}
+
+.about-title {
+  font-size: 2.7rem;
+  font-weight: 700;
+  color: #0f172a;
+  margin-bottom: 20px;
+  line-height: 1.3;
+}
+
+.about-description {
+  color: #64748b;
+  line-height: 1.8;
+  font-size: 1.05rem;
+  margin-bottom: 0;
+}
+
+.about-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.about-card {
+  background: white;
+  padding: 40px 30px;
+  border-radius: 20px;
+  text-align: center;
+  transition: all 0.35s ease;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.05);
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.about-card:hover {
+  transform: translateY(-12px);
+  box-shadow: 0 20px 40px rgba(37, 99, 235, 0.15);
+}
+
+.about-card-icon {
+  width: 70px;
+  height: 70px;
+  background: #eaf2ff;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32px;
+  color: #2563eb;
+  margin-bottom: 20px;
+}
+
+.about-card h5 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #0f172a;
+  margin-bottom: 12px;
+  margin-top: 0;
+}
+
+.about-card p {
+  color: #64748b;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin: 0;
+  flex-grow: 1;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .about-cards-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+  }
+
+  .about-title {
+    font-size: 2.2rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .about-section {
+    padding: 60px 0;
+  }
+
+  .about-header {
+    margin-bottom: 45px;
+  }
+
+  .about-cards-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .about-title {
+    font-size: 1.8rem;
+  }
+
+  .about-description {
+    font-size: 0.95rem;
+  }
+
+  .about-card {
+    padding: 30px 20px;
+  }
+
+  .about-card-icon {
+    width: 60px;
+    height: 60px;
+    font-size: 28px;
+  }
+
+  .about-card h5 {
+    font-size: 1.1rem;
+  }
+}

@@ -31,9 +31,6 @@ The landing page communicates the value of the Placement Sprint program through 
 - **Mobile-first responsiveness:** Bootstrap's grid utilities combined with custom CSS handle breakpoints across desktop, tablet, and mobile, with the Navbar and Hero specifically tuned for smaller viewports.
 - **Reusable primitives:** Elements like `FuzzyText` and `TextLoop`/`TextLoopSection` are built as standalone, reusable components so they can be repurposed for future sections or pages beyond this landing page.
 
-> _Customize this section further with the specific rationale behind your color choices, section ordering, or any tradeoffs you made — this is what you'll walk the interviewer through._
-
----
 
 ## Tech Stack
 
